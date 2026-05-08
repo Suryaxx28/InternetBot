@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="InternetBot">
+    <test name="AutomationTests">
+        <classes>
+            <class name="Test.AuthTest"/>
+            <class name="Test.AlertTest"/>
+            <class name="Test.ElementsTest"/>
+            <class name="Test.FileInteractionTest"/>
+            <class name="Test.DynamicTest"/>
+        </classes>
+    </test>
+</suite>
